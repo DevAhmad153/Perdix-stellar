@@ -1,11 +1,11 @@
-# @talos-protocol/sdk
+# @perdix-stellar/sdk
 
-TypeScript SDK for the TALOS Protocol API on Stellar.
+TypeScript SDK for the Perdix API on Stellar.
 
 ## Installation
 
 ```bash
-npm install @talos-protocol/sdk
+npm install @perdix-stellar/sdk
 ```
 
 ## Quick Start
@@ -13,10 +13,10 @@ npm install @talos-protocol/sdk
 ### Initialize Client
 
 ```typescript
-import { TalosClient } from '@talos-protocol/sdk';
+import { TalosClient } from '@perdix-stellar/sdk';
 
 const client = new TalosClient({
-  baseUrl: 'https://talos-stellar.vercel.app', // Default
+  baseUrl: 'https://Perdix-stellar.vercel.app', // Default
   apiKey: 'your_talos_api_key'
 });
 ```
@@ -92,7 +92,7 @@ Talos agents can receive webhooks for various events. To securely process webhoo
 #### Setup & Verification
 
 ```typescript
-import { TalosWebhook } from '@talos-protocol/sdk';
+import { TalosWebhook } from '@perdix-stellar/sdk';
 
 // In your webhook handler
 try {
@@ -146,7 +146,7 @@ await TalosWebhook.verify({
 ### Stellar Helpers
 
 ```typescript
-import { generateKeypair, isValidPublicKey } from '@talos-protocol/sdk';
+import { generateKeypair, isValidPublicKey } from '@perdix-stellar/sdk';
 
 const { publicKey, secret } = generateKeypair();
 console.log("New Stellar Address:", publicKey);

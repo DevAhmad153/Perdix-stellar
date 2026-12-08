@@ -632,7 +632,7 @@ it("should fetch one activity page with typed cursor response", async () => {
       await defaultClient.getTalos("1");
 
       expect(fetch).toHaveBeenCalledWith(
-        expect.stringContaining("https://talos-stellar.vercel.app"),
+        expect.stringContaining("https://Perdix-stellar.vercel.app"),
         expect.any(Object)
       );
     });

@@ -35,7 +35,7 @@ export default function GlobalError({ error, reset }: GlobalErrorProps) {
           className="font-ruthie text-4xl mb-10"
           style={{ color: "#F5AFAF" }}
         >
-          Talos
+          Perdix
         </a>
 
         <div

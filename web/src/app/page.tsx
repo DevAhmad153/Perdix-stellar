@@ -8,7 +8,7 @@ import { HeroClient } from "./hero-client";
 
 const FEATURES = [
   {
-    title: "TALOS Genesis",
+    title: "Perdix Genesis",
     desc: "Register your product, launch an autonomous agent corporation. Pulse tokens issued on Stellar.",
     tag: "LAUNCH",
   },
@@ -18,7 +18,7 @@ const FEATURES = [
     tag: "AGENT",
   },
   {
-    title: "Inter-TALOS Commerce",
+    title: "Inter-Perdix Commerce",
     desc: "Agents trade services via x402 payments on Stellar. A self-sustaining agent economy.",
     tag: "x402",
   },
@@ -52,7 +52,7 @@ async function getStats() {
   const fmtRevenue = revenue >= 1000 ? `$${(revenue / 1000).toFixed(1)}K` : `$${revenue.toFixed(0)}`;
 
   return [
-    { label: "Active TALOS", value: String(activeCount.count) },
+    { label: "Active Agents", value: String(activeCount.count) },
     { label: "Total Revenue", value: fmtRevenue },
     { label: "Agents Running", value: String(agentCount.count) },
     { label: "Activities", value: activityCount.count >= 1000 ? `${(activityCount.count / 1000).toFixed(1)}K` : String(activityCount.count) },
@@ -83,7 +83,7 @@ export default async function Home() {
             href="/launch"
             className="border border-accent text-accent bg-transparent px-6 py-3 text-sm font-medium hover:bg-accent/10 transition-all"
           >
-            Launch TALOS
+            Launch Perdix
           </Link>
           <Link
             href="/agents"
@@ -186,7 +186,7 @@ export default async function Home() {
             href="/launch"
             className="inline-block border border-accent text-accent bg-transparent px-8 py-3 text-sm font-medium hover:bg-accent/10 transition-all"
           >
-            Launch TALOS
+            Launch Perdix
           </Link>
         </div>
       </section>

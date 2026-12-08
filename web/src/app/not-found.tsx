@@ -4,7 +4,7 @@ export default function NotFound() {
   return (
     <div className="flex flex-col items-center justify-center min-h-[60vh] px-6 text-center">
       <Link href="/" className="text-nav-accent text-4xl font-ruthie mb-10">
-        Talos
+        Perdix
       </Link>
 
       <div className="text-xs text-muted mb-4 tracking-wide">// 404</div>

@@ -3,9 +3,9 @@ requires = ["setuptools>=68.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "talos-agent"
+name = "perdix-agent"
 version = "0.1.0"
-description = "Prime Agent CLI for TALOS Protocol — autonomous GTM agent on Stellar"
+description = "Prime Agent CLI for Perdix — autonomous GTM agents on Stellar"
 requires-python = ">=3.10"
 dependencies = [
     "openai>=1.30",

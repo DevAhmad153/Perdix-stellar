@@ -7,7 +7,7 @@ export function GET() {
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>TALOS Stellar API — Reference</title>
-  <meta name="description" content="Interactive REST API documentation for the TALOS Protocol." />
+  <meta name="description" content="Interactive REST API documentation for Perdix." />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/maple-mono/index.min.css" />
   <link rel="stylesheet" href="https://unpkg.com/swagger-ui-dist@5/swagger-ui.css" />
   <style>

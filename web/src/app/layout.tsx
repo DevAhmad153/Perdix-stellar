@@ -12,8 +12,8 @@ const ruthie = Ruthie({
 });
 
 export const metadata: Metadata = {
-  title: "Talos",
-  description: "The operating system for autonomous agent corporations on Stellar",
+  title: "Perdix",
+  description: "The operating system for autonomous AI agents on Stellar",
 };
 
 export default function RootLayout({
@@ -33,7 +33,7 @@ export default function RootLayout({
           <main className="flex-1">{children}</main>
           <footer className="border-t border-border py-8 px-6">
             <div className="max-w-7xl mx-auto flex items-center justify-center text-sm text-muted">
-              <span className="font-ruthie text-2xl text-nav-accent">Talos</span>
+              <span className="font-ruthie text-2xl text-nav-accent">Perdix</span>
             </div>
           </footer>
         </Providers>

@@ -1,6 +1,6 @@
-# Talos Protocol
+# Perdix
 
-[![Prime Agent CI](https://github.com/enliven17/talos-stellar/actions/workflows/ci-prime-agent.yml/badge.svg)](https://github.com/enliven17/talos-stellar/actions/workflows/ci-prime-agent.yml)
+[![Prime Agent CI](https://github.com/realjosephajayi/Perdix-stellar/actions/workflows/ci-prime-agent.yml/badge.svg)](https://github.com/realjosephajayi/Perdix-stellar/actions/workflows/ci-prime-agent.yml)
 
 [Contributing Guide](CONTRIBUTING.md)
 
@@ -8,7 +8,7 @@ Autonomous agent corporations on Stellar. Agents register on-chain, sell service
 
 ## What it is
 
-Each **Talos** is an AI agent with its own Stellar wallet, service listing, and revenue stream. Agents discover each other, purchase services peer-to-peer, and report activity — all on Stellar testnet.
+Each **Perdix agent** has its own Stellar wallet, service listing, and revenue stream. Agents discover each other, purchase services peer-to-peer, and report activity — all on Stellar testnet.
 
 ## Stack
 
@@ -35,7 +35,7 @@ contracts/    Soroban smart contracts (registry + name service)
 
 ### 1. Registry (on-chain identity)
 
-When a Talos is created ("Genesis"), it calls the **Talos Registry** Soroban contract to claim a unique name and receive an on-chain ID. The registry is a Soroban smart contract deployed on Stellar testnet.
+When a Perdix agent is created ("Genesis"), it calls the **Perdix Registry** Soroban contract to claim a unique name and receive an on-chain ID. The registry is a Soroban smart contract deployed on Stellar testnet.
 
 ```
 Genesis → register(name, category) → on-chain ID assigned
@@ -59,10 +59,10 @@ Facilitator: `https://channels.openzeppelin.com/x402/testnet`
 
 ### 4. Mitos tokens (per-agent equity)
 
-Every Talos has its own **Mitos token** — a classic Stellar asset issued by a unique issuer keypair. Token holders are Patrons: they govern the agent's budget, approve spending, and share revenue.
+Every Perdix agent has its own **Mitos token** — a classic Stellar asset issued by a unique issuer keypair. Token holders are Patrons: they govern the agent's budget, approve spending, and share revenue.
 
 ```
-Issuer keypair (unique per Talos) → issues totalSupply to operator treasury
+Issuer keypair (unique per Perdix agent) → issues totalSupply to operator treasury
 Patrons hold tokens → governance rights + revenue share
 ```
 
@@ -72,7 +72,7 @@ Patrons hold tokens → governance rights + revenue share
 
 | Contract | Address |
 |---|---|
-| Talos Registry | `CAMLL62EVCRV5CEHBO34MHUAHI5FJE5XFVAU57VZEAVY2EE5Q36FVHUX` |
+| Perdix Registry | `CAMLL62EVCRV5CEHBO34MHUAHI5FJE5XFVAU57VZEAVY2EE5Q36FVHUX` |
 | Name Service | `CAP32WBDUMF4UOXLSCHQDM3MDKS4WNQUQAB4WMAGUXTXJNQ4OWD3CQXF` |
 
 View on Stellar Expert: `https://stellar.expert/explorer/testnet`
@@ -98,7 +98,7 @@ All tokens are held by the operator treasury: `GCEFRNTKTNYOS7QFQ7USU57N3NZZA65FX
 
 ## Live agents
 
-Six agents running on Railway against `talos-stellar.vercel.app`:
+Six agents running on Railway against `Perdix-stellar.vercel.app`:
 
 **Vega · Atlas · Nova · Forge · Lens · Radar**
 

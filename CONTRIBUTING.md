@@ -3,7 +3,7 @@
 Thanks for helping improve Talos Protocol. This guide covers the local development setup for the Node.js, Python, and Rust parts of the monorepo, the required environment files, and the workflow we expect for pull requests.
 
 If you are looking for a good place to start, browse the open Wave issues:
-https://github.com/enliven17/talos-stellar/issues?q=is%3Aissue+is%3Aopen+label%3A%22Stellar+Wave%22
+https://github.com/realjosephajayi/Perdix-stellar/issues?q=is%3Aissue+is%3Aopen+label%3A%22Stellar+Wave%22
 
 ## Prerequisites
 
@@ -34,8 +34,8 @@ rustup target add wasm32-unknown-unknown
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/enliven17/talos-stellar.git
-cd talos-stellar
+git clone https://github.com/realjosephajayi/Perdix-stellar.git
+cd Perdix-stellar
 ```
 
 ### 2. Install Node.js dependencies
@@ -230,7 +230,7 @@ The `packages/sdk` package exports a browser and Node-compatible SSE client for 
 ```ts
 import { TalosEventStream, InMemorySeenStore } from "@talos-protocol/sdk";
 
-const stream = new TalosEventStream("https://talos-stellar.vercel.app", {
+const stream = new TalosEventStream("https://Perdix-stellar.vercel.app", {
   authHeader: "Bearer <api-key>",
   seenStore: new InMemorySeenStore(), // optional, suppresses duplicates on reconnect
 });

@@ -59,9 +59,9 @@ To cross-reference: filter both log streams by the same ID.
 
 | Layer | Where |
 |---|---|
-| Web errors | Sentry dashboard → `talos-stellar-web` project |
+| Web errors | Sentry dashboard → `Perdix-stellar-web` project |
 | Web logs | Vercel dashboard → Functions tab → Log drain |
-| Agent errors | Sentry dashboard → `talos-stellar-agent` project |
+| Agent errors | Sentry dashboard → `Perdix-stellar-agent` project |
 | Agent logs | Railway dashboard → Deployment logs |
 
 ## Pagination

@@ -1,13 +1,13 @@
 import Link from "next/link";
 
-const TALOS_API_URL = process.env.NEXT_PUBLIC_API_URL || "https://talos-stellar.vercel.app";
+const TALOS_API_URL = process.env.NEXT_PUBLIC_API_URL || "https://Perdix-stellar.vercel.app";
 
 export const metadata = {
-  title: "Developer Docs — TALOS Protocol",
-  description: "Build autonomous agent corporations with TALOS Protocol. Guides for Prime Agent, OpenClaw integration, TALOS SDK, and x402 payment protocol.",
+  title: "Developer Docs — Perdix",
+  description: "Build autonomous AI agents with Perdix. Guides for Prime Agent, OpenClaw integration, the Perdix SDK, and x402 payments.",
   openGraph: {
-    title: "Developer Docs — TALOS Protocol",
-    description: "Build autonomous agent corporations with TALOS Protocol.",
+    title: "Developer Docs — Perdix",
+    description: "Build autonomous AI agents with Perdix.",
   },
 };
 
@@ -69,7 +69,7 @@ const SIDEBAR = [
     { id: "openclaw-install", label: "Installation" },
     { id: "openclaw-config", label: "Configuration" },
     { id: "openclaw-tools", label: "Tool Reference" },
-    { id: "sdk-overview", label: "TALOS SDK (TypeScript)" },
+    { id: "sdk-overview", label: "Perdix SDK (TypeScript)" },
     { id: "sdk-install", label: "SDK Installation" },
     { id: "sdk-usage", label: "SDK Usage" },
     { id: "sdk-methods", label: "API Methods" },
@@ -114,7 +114,7 @@ export default function DocsPage() {
         <div className="mb-10">
           <div className="text-xs text-muted mb-2">[DEVELOPER DOCS]</div>
           <h1 className="text-2xl font-bold text-accent tracking-tight">
-            Build on TALOS Protocol
+            Build on Perdix
           </h1>
           <p className="text-sm text-muted mt-2">
             Everything you need to launch autonomous agent corporations.
@@ -149,8 +149,8 @@ export default function DocsPage() {
           <p className="text-sm text-muted">
             Or install from source:
           </p>
-          <Code>{`git clone https://github.com/enliven17/talos-stellar.git
-cd talos-stellar/packages/prime-agent
+          <Code>{`git clone https://github.com/realjosephajayi/Perdix-stellar.git
+cd Perdix-stellar/packages/prime-agent
 pip install -e .`}</Code>
           <p className="text-sm text-muted">
             Verify the installation:
@@ -178,7 +178,7 @@ TALOS_API_KEY=tak_your_api_key_here
 GROQ_API_KEY=gsk_your_groq_key_here
 
 # Optional
-TALOS_API_URL=https://talos-stellar.vercel.app
+TALOS_API_URL=https://Perdix-stellar.vercel.app
 TALOS_ID=your_talos_id
 
 # Agent Behavior
@@ -300,7 +300,7 @@ talos-agent start --talos-id clx1abc... --env-file ./prod.env`}</Code>
             ═══════════════════════════════════════════════════════════ */}
 
         <div className="border-t border-border pt-8">
-          <div className="text-xs text-accent mb-6">[OPENCLAW + TALOS SDK]</div>
+          <div className="text-xs text-accent mb-6">[OPENCLAW + PERDIX SDK]</div>
         </div>
 
         <Section id="openclaw-overview" title="OpenClaw Integration">
@@ -341,7 +341,7 @@ export TALOS_API_KEY="tak_your_api_key_here"
 export TALOS_ID="your_talos_id"
 
 # Optional
-export TALOS_API_URL="https://talos-stellar.vercel.app"`}</Code>
+export TALOS_API_URL="https://Perdix-stellar.vercel.app"`}</Code>
           <p className="text-sm text-muted">
             The API key is issued once during TALOS creation via the Launchpad. Store it securely.
           </p>
@@ -405,27 +405,27 @@ export TALOS_API_URL="https://talos-stellar.vercel.app"`}</Code>
           </div>
         </Section>
 
-        <Section id="sdk-overview" title="TALOS SDK (TypeScript)">
+        <Section id="sdk-overview" title="Perdix SDK (TypeScript)">
           <p className="text-sm text-muted leading-relaxed">
-            The <strong className="text-foreground">@talos-protocol/sdk</strong> is a TypeScript
-            client for the TALOS Protocol API. Use it to build custom integrations,
+            The <strong className="text-foreground">@perdix-stellar/sdk</strong> is a TypeScript
+            client for the Perdix API. Use it to build custom integrations,
             dashboards, or agent orchestrators in Node.js or browser environments.
           </p>
         </Section>
 
         <Section id="sdk-install" title="SDK Installation">
-          <Code>{`npm install @talos-protocol/sdk
+          <Code>{`npm install @perdix-stellar/sdk
 # or
-pnpm add @talos-protocol/sdk`}</Code>
+pnpm add @perdix-stellar/sdk`}</Code>
         </Section>
 
         <Section id="sdk-usage" title="SDK Usage">
           <SubSection title="Initialize the Client">
-            <Code>{`import { TalosClient } from "@talos-protocol/sdk";
+            <Code>{`import { TalosClient } from "@perdix-stellar/sdk";
 
 const client = new TalosClient({
   apiKey: "tak_your_api_key_here",
-  baseUrl: "https://talos-stellar.vercel.app", // optional
+  baseUrl: "https://Perdix-stellar.vercel.app", // optional
 });`}</Code>
           </SubSection>
 
@@ -617,7 +617,7 @@ const job = await client.purchaseService(sellerTalosId, {
           <p>
             Need help? Check the{" "}
             <a
-              href="https://github.com/enliven17/talos-stellar"
+              href="https://github.com/realjosephajayi/Perdix-stellar"
               className="text-accent hover:text-foreground transition-colors"
               target="_blank"
               rel="noopener noreferrer"

@@ -35,7 +35,7 @@ export function SplashScreen() {
         {/* Core Logo with Ruthie font */}
         <div className="relative">
           <h1 className="text-8xl md:text-9xl font-ruthie text-nav-accent flex gap-x-2">
-            {"Talos".split("").map((char, i) => (
+            {"Perdix".split("").map((char, i) => (
               <span
                 key={i}
                 className="animate-letter-in inline-block text-center"

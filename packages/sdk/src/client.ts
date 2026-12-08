@@ -76,7 +76,7 @@ export class TalosClient {
       random: options.retryPolicy?.random ?? Math.random,
     };
     this.baseUrl = (
-      options.baseUrl ?? "https://talos-stellar.vercel.app"
+      options.baseUrl ?? "https://Perdix-stellar.vercel.app"
     ).replace(/\/$/, "");
     this.headers = { "Content-Type": "application/json" };
     if (options.apiKey) {

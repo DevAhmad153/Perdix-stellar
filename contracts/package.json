@@ -1,7 +1,7 @@
 {
   "name": "@talos/contracts",
   "version": "0.1.0",
-  "description": "Soroban smart contracts for Talos Protocol on Stellar",
+  "description": "Soroban smart contracts for Perdix on Stellar",
   "private": true,
   "scripts": {
     "build": "cargo build --target wasm32-unknown-unknown --release",
@@ -19,14 +19,14 @@
   "keywords": [
     "stellar",
     "soroban",
-    "talos",
+    "perdix",
     "smart-contracts",
     "web3"
   ],
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/talos-protocol/talos-stellar",
+    "url": "https://github.com/realjosephajayi/Perdix-stellar",
     "directory": "contracts"
   }
 }

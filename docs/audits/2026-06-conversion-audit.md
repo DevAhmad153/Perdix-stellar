@@ -2,8 +2,8 @@
 
 **Audited by:** Floreon  
 **Date:** June 24, 2026  
-**Website:** talos-stellar.vercel.app  
-**Repository:** enliven17/talos-stellar  
+**Website:** Perdix-stellar.vercel.app
+**Repository:** realjosephajayi/Perdix-stellar
 **Audit Type:** Conversion Readiness Assessment
 
 ## Executive Summary

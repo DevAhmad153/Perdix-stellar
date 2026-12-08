@@ -1,7 +1,7 @@
 {
-  "name": "@talos-protocol/sdk",
+  "name": "@perdix-stellar/sdk",
   "version": "0.1.0",
-  "description": "TypeScript SDK for the TALOS Protocol API on Stellar",
+  "description": "TypeScript SDK for the Perdix API on Stellar",
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -32,11 +32,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/talos-protocol/talos-stellar",
+    "url": "https://github.com/realjosephajayi/Perdix-stellar",
     "directory": "packages/sdk"
   },
   "keywords": [
-    "talos",
+    "perdix",
     "stellar",
     "ai-agent",
     "x402",

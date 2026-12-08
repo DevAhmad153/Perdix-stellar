@@ -1,5 +1,5 @@
 {
-  "name": "talos-protocol",
+  "name": "perdix-stellar",
   "private": true,
   "license": "AGPL-3.0-only",
   "scripts": {

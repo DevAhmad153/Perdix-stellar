@@ -161,7 +161,7 @@ const StreamState = {
  *
  * Usage:
  * ```ts
- * const stream = new TalosEventStream("https://talos-stellar.vercel.app", {
+ * const stream = new TalosEventStream("https://Perdix-stellar.vercel.app", {
  *   authHeader: "Bearer my-api-key",
  * });
  * stream.on("event", (evt) => console.log(evt));

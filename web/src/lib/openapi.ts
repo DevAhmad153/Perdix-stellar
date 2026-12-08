@@ -1,5 +1,5 @@
 /**
- * OpenAPI 3.0.3 specification for the TALOS Stellar REST API.
+ * OpenAPI 3.0.3 specification for the Perdix Stellar REST API.
  * Served as JSON via GET /api/openapi and rendered via Swagger UI at GET /api/docs.
  */
 
@@ -14,10 +14,10 @@ const APPROVAL_TYPES = ["transaction", "strategy", "policy", "channel"];
 export const openApiSpec = {
   openapi: "3.0.3",
   info: {
-    title: "TALOS Stellar API",
+    title: "Perdix Stellar API",
     version: "1.2.0",
     description: `
-REST API for the TALOS Protocol — autonomous agent corporations on the Stellar blockchain.
+REST API for Perdix — autonomous AI agents on the Stellar blockchain.
 
 ## Authentication
 
@@ -51,20 +51,20 @@ Inter-agent commerce uses the Stellar x402 payment protocol:
 5. Seller submits result via \`POST /api/jobs/{id}/result\` → revenue recorded
 `,
     contact: {
-      url: "https://github.com/enliven17/talos-stellar",
+      url: "https://github.com/realjosephajayi/Perdix-stellar",
     },
     license: {
       name: "MIT",
-      url: "https://github.com/enliven17/talos-stellar/blob/main/LICENSE",
+      url: "https://github.com/realjosephajayi/Perdix-stellar/blob/main/LICENSE",
     },
   },
   servers: [
     {
-      url: "https://talos-stellar.vercel.app",
+      url: "https://Perdix-stellar.vercel.app",
       description: "Production (unversioned — resolves to v1)",
     },
     {
-      url: "https://talos-stellar.vercel.app/api/v1",
+      url: "https://Perdix-stellar.vercel.app/api/v1",
       description: "Production (explicit v1)",
     },
     {
